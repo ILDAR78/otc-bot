@@ -8,7 +8,7 @@ from aiogram import Bot, Dispatcher, F
 from aiogram.filters import CommandStart
 from aiogram.types import CallbackQuery, InlineKeyboardButton, InlineKeyboardMarkup, Message
 
-TOKEN = os.environ.get("BOT_TOKEN", "")
+TOKEN = os.environ.get("9081620733:AAFdM0w6QUfJktcs7qJlWv_iq9vk75fS7eE", "")
 
 PAIRS = [
     "AUD/USD OTC", "EUR/USD OTC", "GBP/USD OTC",
