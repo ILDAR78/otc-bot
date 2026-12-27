@@ -1,6 +1,5 @@
 import asyncio
 import os
-import os
 print("BOT_TOKEN visible:", bool(os.environ.get("9081620733:AAHNX2TrOJjIOERhAOxHejrsfxR83Is88tE")))
 import random
 import sqlite3
