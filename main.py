@@ -1,6 +1,6 @@
 import asyncio
 import os
-print("BOT_TOKEN visible:", bool(os.environ.get("9081620733:AAHNX2TrOJjIOERhAOxHejrsfxR83Is88tE")))
+print("BOT_TOKEN visible:", bool(os.environ.get("9081620733:AAEeOxah3BgMyrNchwfMKypYfdQnwe1p6rg")))
 import random
 import sqlite3
 from datetime import datetime
@@ -9,7 +9,7 @@ from aiogram import Bot, Dispatcher, F
 from aiogram.filters import CommandStart
 from aiogram.types import CallbackQuery, InlineKeyboardButton, InlineKeyboardMarkup, Message
 
-TOKEN = os.environ.get("9081620733:AAHNX2TrOJjIOERhAOxHejrsfxR83Is88tE", "")
+TOKEN = os.environ.get("9081620733:AAEeOxah3BgMyrNchwfMKypYfdQnwe1p6rg", "")
 
 PAIRS = [
     "AUD/USD OTC", "EUR/USD OTC", "GBP/USD OTC",
@@ -18,7 +18,7 @@ PAIRS = [
     "EUR/JPY OTC", "GBP/JPY OTC", "USD/CAD OTC",
 ]
 
-bot = Bot("9081620733:AAHNX2TrOJjIOERhAOxHejrsfxR83Is88tE", )
+bot = Bot("9081620733:AAEeOxah3BgMyrNchwfMKypYfdQnwe1p6rg", )
 dp = Dispatcher()
 
 
