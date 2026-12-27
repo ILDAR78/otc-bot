@@ -17,7 +17,7 @@ PAIRS = [
     "EUR/JPY OTC", "GBP/JPY OTC", "USD/CAD OTC",
 ]
 
-bot = Bot("9081620733:AAHNX2TrOJjIOERhAOxHejrsfxR83Is88tE", ")
+bot = Bot("9081620733:AAHNX2TrOJjIOERhAOxHejrsfxR83Is88tE", )
 dp = Dispatcher()
 
 
